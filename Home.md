@@ -1,4 +1,4 @@
-Welcome to the amazingly amazing 15Slide wiki!
+Welcome to the amazingly amazing 15Slide wiki! Go to the right to find a page that sparks your interest.
 # Status and To Do list
 * Grid15 classes are done except for more optimization
 * CommandUI is pretty much done, except for better parsing of invalid arguments and commands
