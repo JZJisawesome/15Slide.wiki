@@ -15,3 +15,4 @@ Welcome to the amazingly amazing 15Slide wiki! Go to the right to find a page th
 * Setup a code formatting standard (perhaps ansi)
 * Work on this wiki
 * Learn how to **_not_** accidentally merge experimental branches with master (TWICE!!!)
+* Multi-sized grids (templates anyone???)
