@@ -5,6 +5,8 @@ Note: this may be changed when GTKSlide is merged (gtkmm libraries will have to 
 3. Go to where you downloaded the master branch, and copy the _include_ folder from termcolor into it
 4. Open a terminal in the 15Slide master branch and run `sh ./build.sh`
 5. The compiled 15Slide is in the new bin folder (run by typing `cd bin; ./15Slide`)
+
+Note: If you prefer clang, edit the build.sh script by commenting out `compiler=g++` and uncomment `#compiler=clang++`. You can also specify a different compiler if you wish.
 ## For Windows (minGW cross-platform) (to do)
 # Windows (to do)
 # macOS (to do)
