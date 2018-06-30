@@ -9,7 +9,7 @@ Welcome to the amazingly amazing 15Slide wiki!
 * Spelling needs work
 * UTF-8 support with Windows builds needs fixing (and more support for Windows in general)
 * Better/more documentation
-* Generate doxygen ofen and make a folder for it
+* Generate doxygen often and make a folder for it
 * Testing for macOS (I don't have a mac of any kind)
 * Choose a license (probably MIT for now and switch to LGPL)
 * Setup a code formatting standard (perhaps ansi)
