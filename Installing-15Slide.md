@@ -1,5 +1,9 @@
 Note: this may be changed when GTKSlide is merged (gtkmm libraries will have to be used)
-# Linux
+
+# Downloading a build
+If you are not up to building 15Slide from scratch, [you can grab a release](https://github.com/JZJisawesome/15Slide/releases).
+# Building
+## Linux
 1. Download the master branch of 15Slide
 2. Get the termcolor library from [http://termcolor.readthedocs.io/](http://termcolor.readthedocs.io/)
 3. Go to where you downloaded the master branch, and copy the _include_ folder from termcolor into it
@@ -7,6 +11,6 @@ Note: this may be changed when GTKSlide is merged (gtkmm libraries will have to 
 5. The compiled 15Slide is in the new bin folder (run by typing `cd bin; ./15Slide`)
 
 Note: If you prefer clang, edit the build.sh script by commenting out `compiler=g++` and uncomment `#compiler=clang++`. You can also specify a different compiler if you wish.
-## For Windows (minGW cross-platform) (to do)
-# Windows (to do)
-# macOS (to do)
+### For Windows (minGW cross-platform) (to do)
+## Windows (to do)
+## macOS (to do)
