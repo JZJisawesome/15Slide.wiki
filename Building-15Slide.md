@@ -1,7 +1,10 @@
-# Linux (not done)
-1. Get the termcolor library from [http://termcolor.readthedocs.io/](http://termcolor.readthedocs.io/)
-2. Install the gtkmm libraries for your distrubution (see [https://developer.gnome.org/gtkmm-tutorial/](https://developer.gnome.org/gtkmm-tutorial/))
-3. 
+Note: this may be changed when GTKSlide is merged (gtkmm libraries will have to be used)
+# Linux
+1. Download the master branch of 15Slide
+2. Get the termcolor library from [http://termcolor.readthedocs.io/](http://termcolor.readthedocs.io/)
+3. Go to where you downloaded the master branch, and copy the _include_ folder from termcolor into it
+4. Open a terminal in the 15Slide master branch and run `sh ./build.sh`
+5. The compiled 15Slide is in the new bin folder (run by typing `cd bin; ./15Slide`)
 ## For Windows (minGW cross-platform) (to do)
 # Windows (to do)
 # macOS (to do)
