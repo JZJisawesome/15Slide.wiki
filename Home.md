@@ -14,5 +14,6 @@ Welcome to the amazingly amazing 15Slide wiki! Go to the right to find a page th
 * Choose a license (probably MIT for now and switch to LGPL)
 * Setup a code formatting standard (perhaps ansi)
 * Work on this wiki
-* Learn how to **_not_** accidentally merge experimental branches with master (TWICE!!!)
+* Teach myself how to **_not_** accidentally merge experimental branches with master (TWICE!!!)
 * Multi-sized grids (templates anyone???)
+* File extention (perhaps `.slidesave`)
