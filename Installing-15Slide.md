@@ -11,7 +11,7 @@ If you are not up to building 15Slide from scratch, [you can grab a release](htt
 5. The compiled 15Slide is in the new bin folder
 
 Note: If you prefer clang, edit the build.sh script by commenting out `compiler=g++` and uncomment `#compiler=clang++`. You can also specify a different compiler if you wish.
-### For Windows (minGW cross-platform) (to do)
+### For Windows (minGW cross-platform)
 1. Follow steps _one_ to _three_ in the Linux build instructions
 2. Comment out `compiler=g++` in build.sh and uncomment `#compiler=i686-w64-mingw32-g++`. You may need to specify a different compiler or install one depending on your setup
 3. Open a terminal in the 15Slide master branch and run `sh ./build.sh`
