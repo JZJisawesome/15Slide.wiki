@@ -1,7 +1,7 @@
 Note: this may be changed when GTKSlide is merged (gtkmm libraries will have to be used)
 
 # Downloading a build
-If you are not up to building 15Slide from scratch, [you can grab a release](https://github.com/JZJisawesome/15Slide/releases). Then [run 15Slide](https://github.com/JZJisawesome/15Slide/wiki/Running-15Slide)
+If you are not up to building 15Slide from scratch, [you can grab a release](https://github.com/JZJisawesome/15Slide/releases). Then [run 15Slide](https://github.com/JZJisawesome/15Slide/wiki/Running-15Slide).
 # Building
 ## Linux
 1. Download the master branch of 15Slide
@@ -10,7 +10,7 @@ If you are not up to building 15Slide from scratch, [you can grab a release](htt
 4. Open a terminal in the 15Slide master branch and run `sh ./build.sh`
 5. The compiled 15Slide is in the new bin folder
 
-Note: If you prefer clang, edit the build.sh script by commenting out `compiler=g++` and uncomment `#compiler=clang++`. You can also specify a different compiler if you wish.
+Note: If you prefer clang, edit the build.sh script by commenting out `compiler=g++` and uncommenting `#compiler=clang++`. You can also specify a different compiler if you wish.
 ### For Windows (minGW cross-platform)
 1. Follow steps _one_ to _three_ in the Linux build instructions
 2. Comment out `compiler=g++` in build.sh and uncomment `#compiler=i686-w64-mingw32-g++`. You may need to specify a different compiler or install one depending on your setup
