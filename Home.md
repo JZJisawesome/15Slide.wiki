@@ -16,5 +16,6 @@ Welcome to the amazingly amazing 15Slide wiki! Go to the right to find a page th
 * Work on this wiki
 * Teach myself how to **_not_** accidentally merge experimental branches with master (TWICE!!!)
 * Multi-sized grids (templates anyone???)
-* File extention (perhaps `.slidesave`)
+* File extension (perhaps `.slidesave`)
 * Develop Github Pages (and perhaps move some wiki pages there)
+* Format code better
