@@ -1,7 +1,7 @@
 Note: this may be changed when GTKSlide is merged (gtkmm libraries will have to be used)
 
 # Downloading a build
-If you are not up to building 15Slide from scratch, [you can grab a release](https://github.com/JZJisawesome/15Slide/releases). Then [run 15Slide](https://github.com/JZJisawesome/15Slide/wiki/Running-15Slide).
+If you are not up to building 15Slide from scratch, [you can grab a release](https://github.com/JZJisawesome/15Slide/releases). Choose one with `linux32` for Linux, or `win32` for windows. Then [run 15Slide](https://github.com/JZJisawesome/15Slide/wiki/Running-15Slide).
 # Building
 ## Linux
 1. Download the master branch of 15Slide
