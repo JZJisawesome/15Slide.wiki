@@ -7,13 +7,10 @@
 * Spelling needs work
 * UTF-8 support with Windows builds needs fixing (and more support for Windows in general)
 * Better/more documentation
-* Generate doxygen often and make a folder for it
 * Testing for macOS (I don't have a mac of any kind)
-* Choose a license (probably MIT for now and switch to LGPL)
-* Setup a code formatting standard (perhaps ansi)
+* Setup a code formatting standard
 * Work on this wiki
 * Teach myself how to **_not_** accidentally merge experimental branches with master (TWICE!!!)
 * Multi-sized grids (templates anyone???)
-* File extension (perhaps `.slidesave`)
-* Develop Github Pages (and perhaps move some wiki pages there)
+* Develop Github Pages
 * Format code better
