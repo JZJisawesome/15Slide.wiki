@@ -1,6 +1,7 @@
 # 15Slide
 * [Repository](https://github.com/JZJisawesome/15Slide)
 * [15Slide Website](https://jzjisawesome.github.io/15Slide/)
+* [Bitly 15Slide Link (https://bit.ly/15Slide)](https://bit.ly/15Slide)
 * [Wiki](https://github.com/JZJisawesome/15Slide/wiki)
 * [LGPL License](https://github.com/JZJisawesome/15Slide/blob/master/LICENSE)
 * [CC BY-SA License](https://github.com/JZJisawesome/15Slide/blob/master/LICENCE.creativecommons)
